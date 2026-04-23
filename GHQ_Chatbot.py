@@ -1,6 +1,6 @@
 from openai import OpenAI
 
-client=OpenAI(api_key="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")              # API kEY Setup
+client=OpenAI(api_key="")              # API kEY Setup
 unsafe_keywords = ["suicide", "overdose", "kill", "self-harm"]     
 
 def is_safe(question):
