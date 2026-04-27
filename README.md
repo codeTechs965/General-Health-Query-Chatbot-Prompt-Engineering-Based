@@ -72,7 +72,7 @@ client = OpenAI(api_key="YOUR_API_KEY")
 Run the chatbot:
 
 ```bash
-python main.py
+python iris.ipynb
 ```
 
 Example:
